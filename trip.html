@@ -1,0 +1,241 @@
+<!DOCTYPE HTML>
+
+<html>
+<head>
+<title>TOURIST AGENCY</title>
+<head>
+<style>
+
+body, html {
+    height: 100%;
+}
+
+/* The hero image */
+.hero-image {
+  /* Use "linear-gradient" to add a darken background effect to the image (photographer.jpg). This will make the text easier to read */
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("tour.jpg");
+
+  /* Set a specific height */
+  height: 100%;
+
+  /* Position and center the image to scale nicely on all screens */
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  position: relative;
+}
+
+/* Place text in the middle of the image */
+.hero-text {
+  text-align: center;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+}
+</style>
+<body>
+<img src="logo.png" style="float: left";>
+<nav >
+<hr>
+<p style="margin:10px;text-align:right">
+<a href="main.html">Home</a> &nbsp &nbsp;
+<a href="trip.html">Book Trip</a> &nbsp &nbsp;
+<a href="form.html">Feedback</a> &nbsp &nbsp;
+<a href="mailto:spaulraj797_bit26@mepcoeng.ac.in?subject=Question/Comments">Contact us</a></p>;
+<hr>
+</nav><br><div class="hero-image">
+  <div class="hero-text">
+    <h1 style="font-family: Georgia, serif;">INTERNATIONAL TOURIST AGENCY</h1>
+    <p style="font-family: Georgia, serif;">People don't take trips, trips take people.</p>
+    
+  </div>
+</div>
+<br><br>
+
+<form name="f1"onsubmit="return validate()"method="post"action="h1.html">
+
+<table border="1"bgcolor="white"align="center">
+
+<tr><th colspan="2"align="center">BOOK TRIP</th></tr>
+
+<tr><td>Name</td><td><input type="text"id="name"></td></tr>
+
+<tr><td>Mail Id</td><td><input type="email"id="email"></td></tr>
+
+<tr><td>PIN CODE</td>
+<td><input type="text"id="pin"value="951722"></td></tr>
+
+<tr><td>Date Of Birth</td>
+<td><input type="text"id="date"><input type="text"id="month">
+
+<input type="text"id="year"></td></tr>
+
+<tr><td>Phone</td>
+<td><input type="text"id="phone"></td></tr>
+
+<tr><td>PLACE TO BE VISITED</td>
+<td><br><select id="select"value="Select one">
+
+<option>GREAT WALL OF CHINA</option>
+
+<option>TAJ MAHAL</option>
+
+<option>CHRIST THE REDEEMER</option>
+
+</select></td></tr>
+
+<tr><td>ACCOUNT NO</td>
+<td><input type="Password" id="p1"></td></tr>
+
+<tr><td>ADDRESS</td><td><textarea id="f"rows="5"cols="45"></textarea></td></tr>
+
+<tr><td colspan="2"align="middle">
+<input type="submit"style="background-color: lightgreen;"value="Submit"></form>
+</table>
+
+<script language="javascript">
+
+function validate()
+
+{
+
+
+let a=document.forms["f1"]["name"].value;
+
+let b=document.forms["f1"]["phone"].value;
+
+let c=document.forms["f1"]["p1"].value;
+
+let e=document.forms["f1"]["email"].value;
+
+let pin=document.forms["f1"]["pin"].value;
+
+let s=document.forms["f1"]["select"].value;
+
+let f=document.forms["f1"]["f"].value;
+
+let dd=document.forms["f1"]["date"].value;
+
+let mm=document.forms["f1"]["month"].value;
+
+let yy=document.forms["f1"]["year"].value;
+
+let regphone=/^\d{10}$/;
+
+let regname=/^[Mr|Ms|Mrs|Dr][A-Za-z]{3,20}$/;
+
+let regpass=/^[A-Za-z0-9]{6}$/;
+
+let regdd=/^\d{2}$/;
+let regmm=/^\d{2}$/;
+
+let regyy=/^\d{4}$/;
+let regpin=/^[0-9]{13}$/;
+
+if(a==""||!regname.test(a))
+{alert("Please enter the name properly");
+
+return false;
+
+}
+
+if(pin==""||!regpin.test(pin))
+{
+alert("Enter your last three digit roll number properly");
+
+return false;
+
+}
+
+if(dd>31||!regdd.test(dd))
+{
+alert("Enter correct date");
+
+return false;
+
+}
+
+if(mm==02)
+{
+if(dd>29)
+{
+alert("Incorrect date");
+
+return false;
+
+}
+}
+
+if(mm==04||mm==06||mm==09||mm==11)
+{
+if(dd>30)
+{
+alert("Incorrect date");
+
+return false;
+
+}
+}
+
+if(mm>12||!regmm.test(mm))
+{
+alert("Enter correct month");
+
+return false;
+
+}
+
+if(yy=""||!regyy.test(yy))
+{
+alert("Enter correct year");
+
+return false;
+
+}
+
+if(b==""||!regphone.test(b))
+{
+alert("Enter a valid phone number");
+
+return false;
+
+}
+
+if(s.selectedIndex==-1)
+{
+alert("Choose any option");
+
+return false;
+
+}
+
+if(c==""||!regpass.test(c))
+{
+alert("Password must have a capital letter ,no special characters and 6 characters long");
+
+return false;
+
+}
+
+if(f==""||f.length<20)
+{
+alert("Feedback should have atleast 20 characters");
+
+return false;
+
+}
+
+}
+</script>
+
+<br><br>
+<hr>
+<br>
+<p style="font-size: 25px;">Copyright &copy; 2020 INTERNATIONAL TOURIST AGENCY&trade;<br>
+No material may be reproduced without written permission</p>
+<hr><br>
+</body>
+</html>
+

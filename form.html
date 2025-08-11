@@ -1,0 +1,97 @@
+<!DOCTYPE HTML>
+
+<html>
+<head>
+<title>TOURIST AGENCY</title>
+<head>
+<style>
+
+body, html {
+    height: 100%;
+}
+
+/* The hero image */
+.hero-image {
+  /* Use "linear-gradient" to add a darken background effect to the image (photographer.jpg). This will make the text easier to read */
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("tour.jpg");
+
+  /* Set a specific height */
+  height: 100%;
+
+  /* Position and center the image to scale nicely on all screens */
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  position: relative;
+}
+
+/* Place text in the middle of the image */
+.hero-text {
+  text-align: center;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+}
+</style>
+<body>
+<img src="logo.png" style="float: left";>
+<nav >
+<hr>
+<p style="margin:10px;text-align:right">
+<a href="main.html">Home</a> &nbsp &nbsp;
+<a href="trip.html">Book Trip</a> &nbsp &nbsp;
+<a href="form.html">Feedback</a> &nbsp &nbsp;
+<a href="mailto:spaulraj797_bit26@mepcoeng.ac.in?subject=Question/Comments">Contact us</a></p>;
+<hr>
+</nav><br><div class="hero-image">
+  <div class="hero-text">
+    <h1 style="font-family: Georgia, serif;">INTERNATIONAL TOURIST AGENCY</h1>
+    <p style="font-family: Georgia, serif;">People don't take trips, trips take people.</p>
+    
+  </div>
+</div>
+<br><br>
+<form name="f1"onsubmit="return validate()"method="post"action="h1.html">
+
+<table border="1"bgcolor="white"align="left">
+
+<tr><th colspan="2"align="center">FEEDBACK</th></tr>
+
+<tr><td>Name</td><td><input type="text"id="name"></td></tr>
+
+<tr><td>Mail Id</td><td><input type="email"id="email"></td></tr>
+<tr><td>FEED BACK</td><td><textarea id="f"rows="5"cols="45"></textarea></td></tr>
+
+<tr><td colspan="2"align="middle">
+<input type="submit"style="background-color: lightgreen;"value="Submit"></form>
+</td></tr></table>
+
+<script language="javascript">
+function validate()
+
+{
+
+
+let a=document.forms["f1"]["name"].value;
+
+let e=document.forms["f1"]["email"].value;
+if(a==""||!regname.test(a))
+{alert("Please enter the name properly");
+
+return false;
+
+}
+
+
+}
+</script>
+
+<br><br><br><br><br><br><br><br><br><br><br><br><br>
+<hr>
+<p style="font-size: 25px;">Copyright &copy; 2020 INTERNATIONAL TOURIST AGENCY&trade;<br>
+No material may be reproduced without written permission</p>
+<hr><br>
+</body>
+</html>
